@@ -141,7 +141,3 @@ Distributed under the MIT License. See `LICENSE` for more information.
 **Thaowpsta** - [GitHub Profile](https://www.google.com/search?q=https://github.com/Thaowpsta)
 
 Project Link: [https://github.com/Thaowpsta/Tempestia-IOS-](https://www.google.com/search?q=https://github.com/Thaowpsta/Tempestia-IOS-)
-
-```
-
-```
